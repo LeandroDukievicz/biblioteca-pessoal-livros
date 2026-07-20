@@ -6,6 +6,10 @@ Publicado via GitHub Pages:
 
 https://leandrodukievicz.github.io/biblioteca-pessoal-livros/
 
+PDF para download:
+
+https://leandrodukievicz.github.io/biblioteca-pessoal-livros/biblioteca-pessoal-250-livros.pdf
+
 ## Livros
 
 ### Literatura mundial (50)
@@ -278,4 +282,3 @@ https://leandrodukievicz.github.io/biblioteca-pessoal-livros/
 - A Estrada - Cormac McCarthy
 - Ensaio sobre a Cegueira - José Saramago
 - The Matrix - William Gibson
-
